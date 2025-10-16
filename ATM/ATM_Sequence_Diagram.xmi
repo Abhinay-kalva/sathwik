@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2025-08-05T15:25:05" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Kd1AB5r6bd0u" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="nr0hDBO9NqRx" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="KEwnbtZ7IAOJ" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="U5czAxa34sDI" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="f8Q3Ct0jDaBW" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="QIpVA8XoNUw1" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="MRVSiIq62jBG" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="HjECcLB24EEl" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="SZboyAY7zkU3" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="z83Oat3A2eD9" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="FJgKmTVn8kFR" name="string"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="c5N0odcAOxWY" name="C:Customer"/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="twiVFEtnbQhL" name="A:ATM"/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="1yBXDUvG1ftO" name="ACC:Account"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="0" showpackage="1" showpubliconly="0" showstereotype="1" name="class diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="0" canvaswidth="0" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="0IAHVnFsvJxQ" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets/>
+        <messages/>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="Sequene_Diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="1138" canvaswidth="1258.04" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" autoincrementsequence="1" usefillcolor="1" fillcolor="#ffff00" zoom="114.7826086956522" xmi.id="VvzNHqmJiU9A" documentation="" showscope="1" snapgrid="0" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-904.866" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="Ics98fE02ImK" width="86" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="c5N0odcAOxWY" height="25" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-725.153" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="nduEn565U3gu" width="51" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="twiVFEtnbQhL" height="25" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-565.765" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="Rw45Ajop9Htz" width="89" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="1yBXDUvG1ftO" height="25" drawasactor="0"/>
+        </widgets>
+        <messages>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="2b8dLqZAbFKF" operation="Insert ATM card" linewidth="0" seqnum="1" textcolor="none" usesdiagramusefillcolor="1" x="-861" showstereotype="1" y="124.616" widgetaid="Ics98fE02ImK" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="yLHH8k7Czc32" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="IpyK7bf5Xjkn" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-812" showstereotype="1" y="105" text="Insert ATM card" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="e6cDdMdPobMB" pretext="" role="704" width="104" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="2b8dLqZAbFKF" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="Bsh51W5mZt8M" operation="Request pin" linewidth="0" seqnum="2" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="166.625" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="i4XAnFFqzGyS" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="afi46vvMJ8Ll" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-812" showstereotype="1" y="147" text="Request pin" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="IUIcWt3UAIuO" pretext="" role="704" width="88" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Bsh51W5mZt8M" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="E7X330VL3qGB" operation="Pin entered" linewidth="0" seqnum="3" textcolor="none" usesdiagramusefillcolor="1" x="-861" showstereotype="1" y="220.874" widgetaid="Ics98fE02ImK" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="rmar9xM06t1F" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="PzT92uwRjMmH" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-818" showstereotype="1" y="201" text="Pin entered" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="LJWtCWrzaHC9" pretext="" role="704" width="84" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="E7X330VL3qGB" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Rw45Ajop9Htz" textid="8TgJkSwoPURZ" operation="Verify pin" linewidth="0" seqnum="4" textcolor="none" usesdiagramusefillcolor="1" x="-699" showstereotype="1" y="229.939" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ZWbnB8u30wNo" width="186" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="1nRYcxTJ17Bb" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-667" showstereotype="1" y="210" text="Verify pin" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="LobhKmhM6oki" pretext="" role="704" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="8TgJkSwoPURZ" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="lU5ZFw0JZw3c" operation="Pin ok" linewidth="0" seqnum="5" textcolor="none" usesdiagramusefillcolor="1" x="-707" showstereotype="1" y="263.326" widgetaid="Rw45Ajop9Htz" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="GtVsWr9nAUjf" width="186" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="HStdTnqsUTrw" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-642" showstereotype="1" y="244" text="Pin ok" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="KfEcu1f3ivAW" pretext="" role="704" width="55" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="lU5ZFw0JZw3c" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="5Iang0wmlwvL" operation="Request option" linewidth="0" seqnum="6" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="303.553" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="SsxOxWGolCJp" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="k9jLY9VUINzd" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-800" showstereotype="1" y="286" text="Request option" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="w2ar9G7soCj4" pretext="" role="704" width="94" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="5Iang0wmlwvL" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="nq6frKhfXOoR" operation="option entered" linewidth="0" seqnum="7" textcolor="none" usesdiagramusefillcolor="1" x="-861" showstereotype="1" y="336" widgetaid="Ics98fE02ImK" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ubI9ONHtcs9t" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="BcfXE25J3M97" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-796" showstereotype="1" y="319" text="option entered" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="Q7gVfsEMc880" pretext="" role="704" width="92" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="nq6frKhfXOoR" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="Z2k9yYWwEUz0" operation="request amount" linewidth="0" seqnum="8" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="368" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="IIOF7xSTTD4u" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="BZhrQFZcU0VX" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-801" showstereotype="1" y="351" text="request amount" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="IYkdOE0AqWW5" pretext="" role="704" width="97" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Z2k9yYWwEUz0" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="nu6MSpdf1Dkf" operation="amount entered" linewidth="0" seqnum="9" textcolor="none" usesdiagramusefillcolor="1" x="-861" showstereotype="1" y="404" widgetaid="Ics98fE02ImK" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="zApU8XmGcwht" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ajRPMhUpu3Gr" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-802" showstereotype="1" y="387" text="amount entered" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="sYxcXX3cFlJP" pretext="" role="704" width="98" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="nu6MSpdf1Dkf" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Rw45Ajop9Htz" textid="mLZjdAMFWS49" operation="process transaction" linewidth="0" seqnum="10" textcolor="none" usesdiagramusefillcolor="1" x="-699" showstereotype="1" y="428.063" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="HOgSHJtVFkPW" width="186" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="yUiYQaKKnybd" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-677" showstereotype="1" y="411" text="process transaction" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="Ev8AJGp7BVi5" pretext="" role="704" width="121" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="mLZjdAMFWS49" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="Ca3qADVEPa9X" operation="transaction successful" linewidth="0" seqnum="11" textcolor="none" usesdiagramusefillcolor="1" x="-707" showstereotype="1" y="465.614" widgetaid="Rw45Ajop9Htz" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="2d1xH6L2zKSf" width="186" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ke5f2n90doTW" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-685" showstereotype="1" y="448" text="transaction successful" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="rGApfavVZxgM" pretext="" role="704" width="133" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Ca3qADVEPa9X" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="htOjWbaDsgjl" operation="dispense cash" linewidth="0" seqnum="12" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="500.742" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="GJRRu9QKnhY4" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="8T1vWHQn5Rec" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-825" showstereotype="1" y="483" text="dispense cash" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="mYlJGFU3MM6F" pretext="" role="704" width="94" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="htOjWbaDsgjl" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="Z4IBTGn1LbrZ" operation="request to take cash" linewidth="0" seqnum="13" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="545" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="ft37cV0q0xsr" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ZllDJloMiQub" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-830" showstereotype="1" y="528" text="request to take cash" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="nkKH16aPSwfD" pretext="" role="704" width="126" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Z4IBTGn1LbrZ" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="nduEn565U3gu" textid="KpHGvIvSnkXU" operation="take cash" linewidth="0" seqnum="14" textcolor="none" usesdiagramusefillcolor="1" x="-861" showstereotype="1" y="592" widgetaid="Ics98fE02ImK" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="rUyBP64Isw2j" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="rzrHlhxgF2Xn" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-817" showstereotype="1" y="575" text="take cash" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="PSBDwre68hWY" pretext="" role="704" width="73" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="KpHGvIvSnkXU" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="n3erXzXbAobh" operation="request continuation" linewidth="0" seqnum="15" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="633" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="SMacyry0RprH" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="LBlU8UtnD6BB" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-830" showstereotype="1" y="616" text="request continuation" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="VnmKPIuJkNl4" pretext="" role="704" width="126" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="n3erXzXbAobh" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="SDweu8317XtW" operation="terminate" linewidth="0" seqnum="16" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="675" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="2AszBT4hK7Nh" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="zkj3hzuGr46t" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-820" showstereotype="1" y="658" text="terminate" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="WQhasnwiuMMd" pretext="" role="704" width="73" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="SDweu8317XtW" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="Ics98fE02ImK" textid="L9AM529Ac7Ei" operation="print receipt" linewidth="0" seqnum="17" textcolor="none" usesdiagramusefillcolor="1" x="-869" showstereotype="1" y="724.871" widgetaid="nduEn565U3gu" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="7qcfe7voa1qN" width="170" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="TbDv23FIviqY" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-820" showstereotype="1" y="707" text="print receipt" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="IYPTLZdjnzLz" pretext="" role="704" width="85" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="L9AM529Ac7Ei" height="17"/>
+         </messagewidget>
+        </messages>
+        <associations/>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use Case View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity Relationship Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="VvzNHqmJiU9A" uniqueid="L9AM529Ac7Ei" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component View"/>
+    <listitem open="1" type="827" id="Deployment View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="1" type="813" id="twiVFEtnbQhL"/>
+     <listitem open="1" type="813" id="1yBXDUvG1ftO"/>
+     <listitem open="1" type="813" id="c5N0odcAOxWY"/>
+     <listitem open="0" type="807" id="0IAHVnFsvJxQ" label="class diagram"/>
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="1" type="829" id="KEwnbtZ7IAOJ"/>
+      <listitem open="1" type="829" id="nr0hDBO9NqRx"/>
+      <listitem open="1" type="829" id="f8Q3Ct0jDaBW"/>
+      <listitem open="1" type="829" id="U5czAxa34sDI"/>
+      <listitem open="1" type="829" id="Kd1AB5r6bd0u"/>
+      <listitem open="1" type="829" id="MRVSiIq62jBG"/>
+      <listitem open="1" type="829" id="QIpVA8XoNUw1"/>
+      <listitem open="1" type="829" id="FJgKmTVn8kFR"/>
+      <listitem open="1" type="829" id="HjECcLB24EEl"/>
+      <listitem open="1" type="829" id="z83Oat3A2eD9"/>
+      <listitem open="1" type="829" id="SZboyAY7zkU3"/>
+     </listitem>
+     <listitem open="0" type="810" id="VvzNHqmJiU9A" label="Sequene_Diagram"/>
+    </listitem>
+    <listitem open="1" type="802" id="Use Case View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>
